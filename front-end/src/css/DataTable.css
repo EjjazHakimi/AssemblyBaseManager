@@ -1,0 +1,59 @@
+.assembly-table-card {
+  border-color: rgba(255, 255, 255, 0.08);
+  background-color: #18181f;
+  color: #f1f1f4;
+}
+
+.assembly-table-card__header {
+  background-color: #1e1e27;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.assembly-table-tabs .nav-link {
+  color: #a8a8b8;
+  font-weight: 600;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+}
+
+.assembly-table-tabs .nav-link:hover {
+  color: #ffffff;
+}
+
+.assembly-table-tabs .nav-link.active {
+  color: #ff6a2b;
+  background: transparent;
+  border-bottom-color: #ff6a2b;
+}
+
+.assembly-table {
+  margin-bottom: 0;
+  color: #e6e6ec;
+}
+
+.assembly-table thead th {
+  background-color: #14141a;
+  color: #b4b4c4;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+.assembly-table tbody td {
+  vertical-align: middle;
+  border-bottom-color: rgba(255, 255, 255, 0.06);
+}
+
+.assembly-table__thumb {
+  width: 64px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.assembly-table__actions {
+  white-space: nowrap;
+}
